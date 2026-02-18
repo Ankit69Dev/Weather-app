@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Weather Forecast App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="stars-container">
+    <div id="stars"></div>
+    <div id="stars2"></div>
+    <div id="stars3"></div>
+  </div>
+
+  <div class="app">
+    <h1>Weather Forecast</h1>
+
+    <input
+      type="text"
+      id="city"
+      placeholder="Enter city name"
+    >
+
+    <button onclick="getWeather()">Get Weather</button>
+
+    <div class="result">
+      <p id="temp"></p>
+      <p id="condition"></p>
+      <p id="humidity"></p>
+      <p id="wind"></p>
+    </div>
+  </div>
+
+  <div class="footer">
+  <p>Made with <span class="heart">❤</span> by Ankit</p>
+  <div class="social-links">
+    <a href="https://www.linkedin.com/in/ankit-pandey-b50b87333?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank">LinkedIn</a>
+    <a href="https://www.instagram.com/ankit.pandey03?igsh=aWVrOWI0Z3BkcDRn" target="_blank">Instagram</a>
+    <a href="https://github.com/Ankit69Dev" target="_blank">GitHub</a>
+  </div>
+</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
